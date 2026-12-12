@@ -4,8 +4,7 @@
 
 # 👋 Hey, I'm Arnold Ateyah
 
-### Aspiring Software Developer | Python & Backend Development | AI & Cloud Computing
-
+###### Python & Backend Development | AI & Cloud Computing
 Building practical projects, learning by doing, and turning ideas into working software.
 
 ![Profile Views](https://komarev.com/ghpvc/?username=arnold254&label=Profile%20Views&color=0e75b6&style=for-the-badge)
